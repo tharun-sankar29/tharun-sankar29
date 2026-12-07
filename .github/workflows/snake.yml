@@ -1,32 +1,117 @@
-name: Generate Contribution Snake
+name: Refresh Profile Images
 
 on:
   schedule:
-    - cron: "0 0 * * *" # every day at midnight
+    - cron: "23 2 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/snake.yml
+      - scripts/generate_stats.py
+      - tests/**
+      - assets/**
+
+concurrency:
+  group: profile-images
+  cancel-in-progress: false
 
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
 
-      - name: Generate Snake
-        uses: Platane/snk@v3
+      - name: Test stats generator
+        run: python -B -m unittest discover -s tests -v
+
+      - name: Seed initial stats fallback
+        run: |
+          mkdir -p dist
+          cp assets/github-stats*.svg dist/
+
+      - name: Restore last published images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from urllib.error import HTTPError
+          from urllib.request import Request, urlopen
+
+          repo = os.environ['GITHUB_REPOSITORY']
+          headers = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                     'Accept': 'application/vnd.github.raw+json',
+                     'User-Agent': 'profile-images'}
+          for name in ('github-stats.svg', 'github-stats-dark.svg',
+                       'github-contribution-grid-snake.svg', 'github-contribution-grid-snake-dark.svg'):
+              url = f'https://api.github.com/repos/{repo}/contents/{name}?ref=output'
+              try:
+                  with urlopen(Request(url, headers=headers), timeout=30) as response:
+                      image = response.read()
+              except HTTPError as error:
+                  if error.code == 404:
+                      continue
+                  raise
+              import xml.etree.ElementTree as ET
+              ET.fromstring(image)
+              Path('dist', name).write_bytes(image)
+          PY
+
+      - name: Generate public stats
+        id: stats
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/generate_stats.py --output-dir dist
+
+      - name: Generate snake
+        id: snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: tharun-sankar29
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            generated/github-contribution-grid-snake.svg
+            generated/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push to output branch
+      - name: Validate and stage images
+        env:
+          SNAKE_OUTCOME: ${{ steps.snake.outcome }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          names = ('github-contribution-grid-snake.svg', 'github-contribution-grid-snake-dark.svg')
+          if os.environ['SNAKE_OUTCOME'] == 'success':
+              images = {name: Path('generated', name).read_bytes() for name in names}
+              for image in images.values():
+                  ET.fromstring(image)
+              for name, image in images.items():
+                  Path('dist', name).write_bytes(image)
+          for name in ('github-stats.svg', 'github-stats-dark.svg', *names):
+              image = ET.parse(Path('dist', name))
+              assert image.getroot().tag == '{http://www.w3.org/2000/svg}svg', name
+          PY
+
+      - name: Publish images to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Report refresh failures
+        if: steps.stats.outcome == 'failure' || steps.snake.outcome == 'failure'
+        run: |
+          echo 'A refresh failed. Previous valid images were retained; inspect the failed step.'
+          exit 1

@@ -1,93 +1,87 @@
-<!-- Profile Badges -->
-[![GitHub followers](https://img.shields.io/github/followers/tharun-sankar29?logo=GitHub&style=flat)](https://github.com/tharun-sankar29)
-![Profile Views](https://komarev.com/ghpvc/?username=tharun-sankar29&style=flat)
+# Hi, I'm Tharun Sankar 👋
 
-# 👋 Hi, I'm Tharun Sankar
+**IT undergraduate at VIT Vellore · Seeking AI/ML engineering internships**
 
-Exploring the maze of computer science, passionate about building robust software and pushing the boundaries of AI.
+I build LLM applications that turn documents and conversations into useful workflows—from audit automation to adaptive voice interviews and software engineering agents.
 
----
+[Email](mailto:tharunsankarmohanraj@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tharun-sankar-mohanraj-14b03828b) · [LeetCode](https://leetcode.com/u/OXoSVNacyx/)
 
-<table>
-  <tr>
-    <th width="50%">Stats</th>
-    <th width="50%">Consistency</th>
-  </tr>
-  <tr>
-    <td>
-      <img width="100%" height="auto" src="https://github-readme-stats.vercel.app/api?username=tharun-sankar29&show_icons=true&theme=tokyonight&count_private=true" alt="stats" />
-      <img width="100%" height="auto" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharun-sankar29&layout=compact&theme=tokyonight" alt="top languages" />
-    </td>
-    <td>
-      <img width="100%" height="auto" src="https://github-readme-streak-stats.herokuapp.com/?user=tharun-sankar29&theme=tokyonight" alt="consistency" />
-    </td>
-  </tr>
-</table>
+## Featured projects
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=tharun-sankar29&theme=tokyonight&margin-w=10&margin-h=15" alt="tharun-sankar29 trophies" />
-  </a>
-</p>
+### [Adaptive Skill Graph AI Interviewer](https://github.com/tharun-sankar29/AI-Interviewer)
 
----
+A resume- and job-description-aware interviewer that adapts questions to a candidate's answers.
 
-## 🧰 My Toolbox
+- Retrieves relevant context with LlamaIndex and MiniLM, then tracks skill mastery, confidence, and prerequisites to guide follow-ups.
+- Combines Groq question generation and evaluation with Gemini for skill-graph setup and fallback.
+- Supports voice interviews with Silero VAD, local faster-whisper transcription, and Piper speech synthesis; generates per-skill feedback and a final report.
 
-### 🛠️ & 💻 Tools and Technologies
+**Built with:** Python, Flask, LlamaIndex, MiniLM, Groq, Gemini, faster-whisper, Piper, Silero VAD
 
-<p align="left">
-  <a href="https://golang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="60" height="60"/></a>
-  <a href="https://www.cprogramming.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="60" height="60"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="60" height="60"/></a>
-  <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="60" height="60"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="60" height="60"/></a>
-  <a href="https://nodejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="60" height="60"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="60" height="60"/></a>
-  <a href="https://www.w3.org/TR/CSS/#css" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="60" height="60"/></a>
-  <a href="https://react.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="60" height="60"/></a>
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60" height="60"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="60" height="60"/></a>
-  <a href="https://www.sqlite.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="60" height="60"/></a>
-  <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn" width="60" height="60"/></a>
-  <a href="https://www.tensorflow.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="60" height="60"/></a>
-  <a href="https://openai.com/" target="_blank"><img src="https://cdn.simpleicons.org/openai/00A67E/ffffff" alt="OpenAI" width="60" height="60"/></a>
-</p>
+### Multi-Agent Software Engineering Assistant
 
----
+A local app that coordinates Planner, Coder, and Reviewer agents to propose changes to Python repositories.
 
-## 🚀 About Me
+- Isolates tasks in Git worktrees and presents proposed diffs alongside unit test results for review.
+- Persists progress and pending approvals in SQLite so users can reconnect to running tasks.
+- Feeds failed tests and their error output back to the coding agent for revision.
 
-- 💡 Passionate about software engineering, AI, and automation.
-- 🛠️ Skilled in Go, C, C++, Python, JavaScript, Node.js, HTML, CSS, React, MongoDB, SQL.
-- 🤖 Interests: Machine Learning, Generative AI, Deep Learning (basics), AI Agents.
-- 👨‍💻 **Internship (First Year):** Automated a workflow using ChatGPT AI and Golang.
-- 🌱 Always learning, currently exploring advanced AI and agent frameworks.
+**Built with:** Python, Streamlit, Gemini API, Git worktrees, SQLite<br>
+*Source code is not currently linked publicly.*
 
----
+### [AI Tutor](https://github.com/tharun-sankar29/AI-Tutor)
 
-## 🚩 Featured Projects
+A JEE/NEET-focused learning assistant using retrieval-augmented generation for contextual questions and answers.
 
-- [🧠 AI Tutor](https://github.com/tharun-sankar29/ai-tutor) — A JEE/NEET-focused AI assistant using OpenAI and Retrieval-Augmented Generation (RAG).
-- [🎥 Parallel Frame Differencing](https://github.com/tharun-sankar29/video-differencing) — Real-time video change detection using Python multiprocessing and computer architecture concepts.
+- Uses OpenAI and Pinecone for semantic retrieval and context-grounded responses.
 
+**Built with:** OpenAI API, Pinecone, RAG
 
----
+## Experience
 
-## 🌐 Connect With Me
+### AI Intern · AuditCue, Chennai
 
-<p align="left"> <a href="mailto:tharunsan123@gmail.com" target="_blank"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /> </a> <a href="https://www.linkedin.com/in/tharun-sankar/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="https://twitter.com/tharunsankar29" target="_blank"> <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /> </a> <a href="https://github.com/tharun-sankar29" target="_blank"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> </a> <a href="https://" target="_blank"> <img src="https://img.shields.io/badge/Blog-000000?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" /> </a> </p>
+**June – July 2025**
 
+- Built an LLM workflow that mapped regulatory updates to affected audit controls in about 5–10 minutes per first-pass review.
+- Compared updated requirements against governance documents to identify potential compliance gaps and recommend corrective actions.
+- Compared independent analyses from multiple LLMs to check for inconsistencies.
 
+**May – July 2024**
 
----
+- Built an LLM workflow that reduced estimated audit-report drafting time from **2–3 hours to 10–30 minutes per report**.
+- Converted unstructured auditor inputs into structured report sections, using prior reports to match format and writing style.
 
-## 📊 Dev Quotes
+## Technical skills
 
-![Dev Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-007D9C?style=flat&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
----
+- **Languages:** Python, Go, JavaScript, SQL, C++, Bash
+- **AI/ML:** RAG, LLM orchestration, LlamaIndex, MiniLM, scikit-learn, speech pipelines
+- **Backend & data:** FastAPI, Flask, Node.js, REST APIs, WebSockets, MongoDB, DynamoDB
+- **Cloud & tools:** AWS EC2, Amazon S3, Groq API, Gemini API, OpenAI API, Git, Linux
 
-<!-- Contribution Snake Animation -->
-![Contribution Snake](https://raw.githubusercontent.com/tharun-sankar29/tharun-sankar29/output/github-contribution-grid-snake-dark.svg)
+## Education
 
+**Vellore Institute of Technology, Vellore**<br>
+B.Tech in Information Technology · 2023–Present · CGPA: 8.39
+
+## GitHub activity
+
+<!-- Merge the image workflow and run it once to populate the output branch. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tharun-sankar29/tharun-sankar29/output/github-stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tharun-sankar29/tharun-sankar29/output/github-stats.svg" />
+  <img src="assets/github-stats.svg" alt="Public GitHub repositories, stars, and recent activity; update date and activity window are shown on the card" width="600" />
+</picture>
+
+*Public data only. Recent activity counts up to GitHub's latest 300 public events from the past 30 days; it is not a commit count or a streak.*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tharun-sankar29/tharun-sankar29/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tharun-sankar29/tharun-sankar29/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/tharun-sankar29/tharun-sankar29/output/github-contribution-grid-snake.svg" alt="Animated snake following my GitHub contribution graph" width="880" />
+</picture>
