@@ -1,84 +1,52 @@
 # Hi, I'm Tharun Sankar 👋
 
-**IT undergraduate at VIT Vellore · Seeking AI/ML engineering internships**
-
-I build LLM applications that turn documents and conversations into useful workflows—from audit automation to adaptive voice interviews and software engineering agents.
+I'm an IT undergraduate at **VIT Vellore**, building LLM applications, retrieval systems, and AI developer tools. I'm looking for **AI/ML engineering internships** where I can turn ideas into useful software.
 
 [Email](mailto:tharunsankarmohanraj@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tharun-sankar-mohanraj-14b03828b) · [LeetCode](https://leetcode.com/u/OXoSVNacyx/)
 
-## Featured projects
+## What I've built
 
 ### [Adaptive Skill Graph AI Interviewer](https://github.com/tharun-sankar29/AI-Interviewer)
 
-A resume- and job-description-aware interviewer that adapts questions to a candidate's answers.
+A voice interviewer that uses a resume and job description to ask relevant technical questions. A skill graph tracks mastery and prerequisites to adapt follow-ups; transcription and speech synthesis run locally.
 
-- Retrieves relevant context with LlamaIndex and MiniLM, then tracks skill mastery, confidence, and prerequisites to guide follow-ups.
-- Combines Groq question generation and evaluation with Gemini for skill-graph setup and fallback.
-- Supports voice interviews with Silero VAD, local faster-whisper transcription, and Piper speech synthesis; generates per-skill feedback and a final report.
-
-**Built with:** Python, Flask, LlamaIndex, MiniLM, Groq, Gemini, faster-whisper, Piper, Silero VAD
+**Python · Flask · LlamaIndex · Groq · Gemini** · [Explore the code →](https://github.com/tharun-sankar29/AI-Interviewer)
 
 ### Multi-Agent Software Engineering Assistant
 
-A local app that coordinates Planner, Coder, and Reviewer agents to propose changes to Python repositories.
+A local app where Planner, Coder, and Reviewer agents work together on Python repositories. Each task runs in an isolated Git worktree, with proposed diffs and test results available for review before applying changes.
 
-- Isolates tasks in Git worktrees and presents proposed diffs alongside unit test results for review.
-- Persists progress and pending approvals in SQLite so users can reconnect to running tasks.
-- Feeds failed tests and their error output back to the coding agent for revision.
-
-**Built with:** Python, Streamlit, Gemini API, Git worktrees, SQLite<br>
-*Source code is not currently linked publicly.*
+**Python · Streamlit · Gemini · SQLite** · *Code not linked*
 
 ### [AI Tutor](https://github.com/tharun-sankar29/AI-Tutor)
 
-A JEE/NEET-focused learning assistant using retrieval-augmented generation for contextual questions and answers.
+A JEE/NEET learning assistant that retrieves relevant material to support contextual answers, using OpenAI and Pinecone for its RAG pipeline.
 
-- Uses OpenAI and Pinecone for semantic retrieval and context-grounded responses.
+**OpenAI API · Pinecone · RAG** · [Explore the code →](https://github.com/tharun-sankar29/AI-Tutor)
 
-**Built with:** OpenAI API, Pinecone, RAG
+## Where I've worked
 
-## Experience
+Across two **AI internships at AuditCue (2024 and 2025)**, I built LLM workflows for audit-report drafting and mapping regulatory changes to affected controls.
 
-### AI Intern · AuditCue, Chennai
-
-**June – July 2025**
-
-- Built an LLM workflow that mapped regulatory updates to affected audit controls in about 5–10 minutes per first-pass review.
-- Compared updated requirements against governance documents to identify potential compliance gaps and recommend corrective actions.
-- Compared independent analyses from multiple LLMs to check for inconsistencies.
-
-**May – July 2024**
-
-- Built an LLM workflow that reduced estimated audit-report drafting time from **2–3 hours to 10–30 minutes per report**.
-- Converted unstructured auditor inputs into structured report sections, using prior reports to match format and writing style.
-
-## Technical skills
+## Tools I work with
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-007D9C?style=flat&logo=go&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-- **Languages:** Python, Go, JavaScript, SQL, C++, Bash
-- **AI/ML:** RAG, LLM orchestration, LlamaIndex, MiniLM, scikit-learn, speech pipelines
-- **Backend & data:** FastAPI, Flask, Node.js, REST APIs, WebSockets, MongoDB, DynamoDB
-- **Cloud & tools:** AWS EC2, Amazon S3, Groq API, Gemini API, OpenAI API, Git, Linux
-
-## Education
-
-**Vellore Institute of Technology, Vellore**<br>
-B.Tech in Information Technology · 2023–Present · CGPA: 8.39
+**AI:** RAG, LLM orchestration, LlamaIndex, local speech pipelines<br>
+**Backend & infrastructure:** Flask, FastAPI, Node.js, SQL, MongoDB, AWS, Git
 
 ## GitHub activity
 
-<!-- Merge the image workflow and run it once to populate the output branch. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tharun-sankar29/tharun-sankar29/output/github-stats-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tharun-sankar29/tharun-sankar29/output/github-stats.svg" />
   <img src="assets/github-stats.svg" alt="Public GitHub repositories, stars, and recent activity; update date and activity window are shown on the card" width="600" />
 </picture>
 
-*Public data only. Recent activity counts up to GitHub's latest 300 public events from the past 30 days; it is not a commit count or a streak.*
+*Public activity: up to 300 events from the past 30 days.*
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tharun-sankar29/tharun-sankar29/output/github-contribution-grid-snake-dark.svg" />
