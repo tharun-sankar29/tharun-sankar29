@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="264" viewBox="0 0 600 264" role="img" aria-labelledby="title description">
+<title id="title">tharun-sankar29 — public GitHub activity</title>
+<desc id="description">9 public repositories, 2 stars on non-fork repositories, 3 recent public events. Events cover up to the latest 300 public events in the past 30 days. Updated 2026-12-12 UTC.</desc>
+<rect x="0.5" y="0.5" width="599" height="263" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">
+<text x="24" y="39" fill="#f0f6fc" font-size="21" font-weight="600">Public GitHub activity</text>
+<text x="24" y="91" fill="#9198a1">Public repositories</text><text x="572" y="91" text-anchor="end" fill="#79c0ff" font-weight="600">9</text><text x="24" y="133" fill="#9198a1">Stars on non-fork repositories</text><text x="572" y="133" text-anchor="end" fill="#79c0ff" font-weight="600">2</text><text x="24" y="175" fill="#9198a1">Recent public events</text><text x="572" y="175" text-anchor="end" fill="#79c0ff" font-weight="600">3</text>
+<path d="M24 196 H576" stroke="#30363d"/>
+<text x="24" y="222" fill="#9198a1" font-size="12">Events: latest 300 public events, past 30 days</text>
+<text x="24" y="245" fill="#9198a1" font-size="12">Updated 2026-12-12 UTC · github.com/tharun-sankar29</text>
+</g>
+</svg>
